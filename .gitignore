@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Dataset folders (DO NOT PUSH)
+images/
+split/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
